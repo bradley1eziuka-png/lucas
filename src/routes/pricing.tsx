@@ -7,6 +7,7 @@ import {
   CLEANING_TYPES,
   GENERAL_DISCLAIMER,
   HANDYMAN_ITEMS,
+  ESTATE_SALE_NOTE,
   HOUSE_CALL_NOTE,
   JUNK_LOADS,
   JUNK_SERVICES,
@@ -226,6 +227,13 @@ function PricingPage() {
                   ) : null}
                   .
                 </Note>
+                <h4 className="mb-1 mt-6 text-sm font-bold text-foreground">
+                  Estate sale assistance
+                </h4>
+                <p className="text-sm text-muted-foreground">
+                  {ESTATE_SALE_NOTE} This is separate from estate cleanouts, which clear unwanted
+                  belongings from a property and are quoted individually.
+                </p>
               </Card>
             </Reveal>
           </div>

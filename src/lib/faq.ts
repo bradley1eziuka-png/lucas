@@ -15,7 +15,7 @@ type FaqSource = Faq & {
 const sources = (): FaqSource[] => [
   {
     q: "What services do you offer?",
-    a: `${business.name} offers three kinds of help: Clean It (residential cleaning, deep cleaning, move-in/move-out cleaning, real estate cleaning and staging, decluttering and organizing), Fix It (handyman services and minor repairs), and Clear It (junk removal and property cleanouts).`,
+    a: `${business.name} offers three kinds of help: Clean It (residential cleaning, deep cleaning, move-in/move-out cleaning, real estate cleaning and staging, decluttering and organizing), Fix It (handyman services and minor repairs), and Clear It (junk removal, property and estate cleanouts, and estate sale assistance).`,
   },
   {
     q: "How much does cleaning cost?",

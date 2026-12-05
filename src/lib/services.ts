@@ -980,7 +980,7 @@ const allServices: Service[] = [
       {
         heading: "Types of cleanouts",
         body: [
-          "We offer garage cleanouts, basement and attic cleanouts, property cleanups, estate cleanouts, and estate sale assistance. Estate sale assistance and estate cleanouts are separate services, so let us know which you need.",
+          "We offer garage cleanouts, basement and attic cleanouts, property cleanups, and estate cleanouts. Estate cleanouts clear unwanted belongings from a property, while estate sale assistance (a separate service) is about selling and organizing items. Let us know which you need.",
         ],
       },
       {
@@ -1007,6 +1007,12 @@ const allServices: Service[] = [
         slug: "deep-cleaning",
         after: " can finish the job.",
       },
+      {
+        before: "Looking to sell belongings? See ",
+        anchor: "estate sale assistance",
+        slug: "estate-sale-assistance",
+        after: ".",
+      },
     ],
     enabled: true,
     priority: false,
@@ -1015,7 +1021,7 @@ const allServices: Service[] = [
     formOption: "Property / Estate Cleanout",
     title: "Property & Estate Cleanouts",
     short: "Garage, basement, attic, property, and estate cleanouts.",
-    card: "Garage, basement, and attic cleanouts, property cleanups, estate cleanouts, and estate sale assistance.",
+    card: "Garage, basement, and attic cleanouts, property cleanups, and estate cleanouts.",
     image: "",
     imageAlt: "",
     heroImage: "",
@@ -1025,13 +1031,12 @@ const allServices: Service[] = [
     intro:
       "Overwhelmed by a full garage or an entire estate? We'll help you work through it, one room at a time.",
     overview:
-      "Cleanouts can be a lot, especially during a difficult time. We offer garage, basement, and attic cleanouts, property cleanups, estate cleanouts, and estate sale assistance. Estate cleanouts are quoted individually, so please call us.",
+      "Cleanouts can be a lot, especially during a difficult time. We offer garage, basement, and attic cleanouts, property cleanups, and estate cleanouts. Estate cleanouts are quoted individually, so please call us.",
     tasks: [
       "Garage cleanouts",
       "Basement and attic cleanouts",
       "Property cleanups",
       "Estate cleanouts",
-      "Estate sale assistance",
       "Construction debris removal",
     ],
     benefits: [
@@ -1046,7 +1051,86 @@ const allServices: Service[] = [
       },
       {
         q: "Are estate sales and estate cleanouts the same thing?",
-        a: "No, they're different services. We offer estate sale assistance and estate cleanouts separately; let us know which you need.",
+        a: "No, they're different services. Estate sale assistance is about selling and organizing items; an estate cleanout clears unwanted belongings from a property. We offer them separately, so let us know which you need.",
+      },
+    ],
+  },
+  {
+    slug: "estate-sale-assistance",
+    seoTitle: "Estate Sale Assistance in Bremen, IN | Lucas Property Solutions",
+    seoDescription:
+      "Estate sale assistance in Bremen, Indiana: help with estate sale arrangements, organizing belongings, and preparing a property for a transition. Call to discuss your needs.",
+    cta: "Ask About Estate Sale Assistance",
+    sections: [
+      {
+        heading: "Help when a property is changing hands",
+        body: [
+          "Lucas Property Solutions helps families and property owners with estate sale arrangements, organizing belongings, and preparing properties for transitions. Contact our team to discuss your estate sale needs and available services.",
+        ],
+      },
+      {
+        heading: "Estate sale assistance vs. estate cleanouts",
+        body: [
+          "Estate sale assistance is about selling and organizing items: sorting belongings and helping arrange a sale. An estate cleanout is about clearing unwanted belongings out of a property. They are separate services, and some families need both. Tell us what you need and we'll help you sort it out.",
+        ],
+      },
+      {
+        heading: "How pricing works",
+        body: [
+          "Estate sale commission: 35–45% of sales proceeds (pending confirmation of final terms). Please call us to discuss how this applies to your situation. Estate cleanouts are priced separately.",
+        ],
+      },
+    ],
+    links: [
+      {
+        before: "Need unwanted items cleared from the property? See ",
+        anchor: "property and estate cleanouts",
+        slug: "property-estate-cleanouts",
+        after: ".",
+      },
+      {
+        before: "For smaller hauling jobs, see ",
+        anchor: "junk removal",
+        slug: "junk-removal",
+        after: ".",
+      },
+    ],
+    enabled: true,
+    priority: false,
+    category: "clear",
+    icon: "home",
+    formOption: "Estate Sale Assistance",
+    title: "Estate Sale Assistance",
+    short: "Help with estate sale arrangements and organizing belongings.",
+    card: "Help with estate sale arrangements, organizing belongings, and preparing properties for transitions.",
+    image: "",
+    imageAlt: "",
+    heroImage: "",
+    heroAlt: "",
+    eyebrow: "Clear It",
+    tagline: "A helping hand through a transition.",
+    intro:
+      "Helping families and property owners with estate sale arrangements, organizing belongings, and preparing properties for transitions.",
+    overview:
+      "Lucas Property Solutions helps families and property owners with estate sale arrangements, organizing belongings, and preparing properties for transitions. Contact our team to discuss your estate sale needs and available services.",
+    tasks: [
+      "Estate sale arrangements",
+      "Organizing belongings",
+      "Preparing a property for a transition",
+    ],
+    benefits: [
+      "Help from a personal, family-owned team",
+      "Separate from estate cleanouts, so you only choose what you need",
+      "Terms discussed with you up front",
+    ],
+    faqs: [
+      {
+        q: "How much does estate sale assistance cost?",
+        a: "Estate sale commission: 35–45% of sales proceeds (pending confirmation of final terms). Call (574) 850-3716 and we'll talk through your situation.",
+      },
+      {
+        q: "Are estate sales and estate cleanouts the same thing?",
+        a: "No. Estate sale assistance is about selling and organizing items. An estate cleanout is about clearing unwanted belongings from a property. Let us know which you need, or both.",
       },
     ],
   },

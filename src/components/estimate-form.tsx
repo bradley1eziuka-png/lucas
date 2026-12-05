@@ -33,6 +33,7 @@ export const SERVICE_OPTIONS = [
   "TV / Fixture Installation",
   "Junk Removal",
   "Property / Estate Cleanout",
+  "Estate Sale Assistance",
   "Other",
 ];
 

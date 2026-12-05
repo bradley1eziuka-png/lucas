@@ -8,6 +8,9 @@
 export const HOUSE_CALL_FEE = 150;
 export const HOUSE_CALL_NOTE =
   "A $150 house-call/initial assessment charge (up to one hour) is advertised. Please contact us to confirm how this applies to your project.";
+/** Client-stated range; final terms not yet confirmed, so always show with this qualifier. */
+export const ESTATE_SALE_NOTE =
+  "Estate sale commission: 35–45% of sales proceeds (pending confirmation of final terms).";
 export const GENERAL_DISCLAIMER =
   "Estimates are preliminary starting prices, not a quote or a guarantee. Final pricing may vary with the size, condition, and details of your project.";
 export const CLEANING_DISCLAIMER =
