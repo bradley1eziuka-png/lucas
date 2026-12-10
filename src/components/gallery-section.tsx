@@ -2,6 +2,7 @@ import { Link } from "@tanstack/react-router";
 import { business } from "@/lib/business";
 import { SectionHeading } from "@/components/section-heading";
 import { Reveal } from "@/components/reveal";
+import { HOME_WORK_IMAGES, workImageSrc, workImageSrcSet } from "@/lib/work-media";
 
 export function GallerySection() {
   return (
@@ -41,6 +42,30 @@ export function GallerySection() {
               </div>
             </Reveal>
           ))}
+        </div>
+
+        <div className="mt-14">
+          <h3 className="text-center text-lg font-bold text-foreground">
+            Handyman &amp; Property Work
+          </h3>
+          <div className="mx-auto mt-5 grid max-w-3xl grid-cols-3 gap-2 sm:gap-4">
+            {HOME_WORK_IMAGES.map((img, i) => (
+              <Reveal key={img.id} delay={i * 70}>
+                <div className="group relative aspect-[3/4] overflow-hidden rounded-2xl border border-border shadow-sm">
+                  <img
+                    src={workImageSrc(img.id, 640)}
+                    srcSet={workImageSrcSet(img.id)}
+                    sizes="(min-width: 768px) 240px, 33vw"
+                    alt={img.alt}
+                    loading="lazy"
+                    width={img.width}
+                    height={img.height}
+                    className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                  />
+                </div>
+              </Reveal>
+            ))}
+          </div>
         </div>
 
         <div className="mt-10 text-center">

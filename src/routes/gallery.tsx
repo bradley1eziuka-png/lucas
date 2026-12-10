@@ -6,6 +6,8 @@ import { FinalCta } from "@/components/final-cta";
 import { Reveal } from "@/components/reveal";
 import { TransformationVideo } from "@/components/transformation-video";
 import { TRANSFORMATION_VIDEO } from "@/lib/transformation-video";
+import { ProjectVideo } from "@/components/project-video";
+import { FANS_VIDEO, WORK_GROUPS, workImageSrc, workImageSrcSet } from "@/lib/work-media";
 
 export const Route = createFileRoute("/gallery")({
   head: () =>
@@ -13,7 +15,7 @@ export const Route = createFileRoute("/gallery")({
       title: `Home Photo Gallery | Cleaning in Bremen, IN | ${BRAND_SHORT}`,
       rawTitle: true,
       description:
-        "Browse photos of homes in and around Bremen, Indiana from Lucas Property Solutions, from kitchens and bathrooms to dining and living rooms.",
+        "Browse photos of homes in and around Bremen, Indiana from Lucas Property Solutions, from kitchens and bathrooms to dining and living rooms, plus handyman and property project photos.",
       path: "/gallery",
       image: business.gallery.images[0]?.src,
     }),
@@ -66,6 +68,62 @@ function GalleryPage() {
                   </div>
                 </div>
               </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="border-t border-border bg-secondary/30 px-4 py-16 sm:px-6 lg:px-8 lg:py-20">
+        <div className="mx-auto max-w-7xl">
+          <div className="mb-10 text-center">
+            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-primary">
+              Handyman &amp; Property Work
+            </p>
+            <h2 className="mt-2 text-balance text-3xl font-bold text-foreground sm:text-4xl">
+              Photos From Our Handyman Projects
+            </h2>
+            <p className="mx-auto mt-3 max-w-2xl text-pretty text-muted-foreground">
+              A look at fixtures, installations, and property work from our projects.
+            </p>
+          </div>
+          <div className="flex flex-col gap-12">
+            {WORK_GROUPS.map((group, gi) => (
+              <div key={group.title}>
+                <h3 className="mb-4 text-lg font-bold text-foreground">{group.title}</h3>
+                <div className="columns-1 gap-4 sm:columns-2 lg:columns-3 [&>*]:mb-4">
+                  {group.images.map((img, i) => (
+                    <Reveal key={img.id} delay={(i % 3) * 80}>
+                      <figure className="overflow-hidden rounded-2xl border border-border bg-card shadow-sm break-inside-avoid">
+                        <img
+                          src={workImageSrc(img.id, 1100)}
+                          srcSet={workImageSrcSet(img.id)}
+                          sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+                          alt={img.alt}
+                          loading="lazy"
+                          width={img.width}
+                          height={img.height}
+                          className="h-auto w-full"
+                        />
+                        <figcaption className="px-4 py-3 text-sm font-medium text-foreground/80">
+                          {img.caption}
+                        </figcaption>
+                      </figure>
+                    </Reveal>
+                  ))}
+                  {gi === 0 ? (
+                    <Reveal delay={160}>
+                      <figure className="overflow-hidden rounded-2xl border border-border bg-card shadow-sm break-inside-avoid">
+                        <div className="aspect-video">
+                          <ProjectVideo />
+                        </div>
+                        <figcaption className="px-4 py-3 text-sm font-medium text-foreground/80">
+                          {FANS_VIDEO.caption}
+                        </figcaption>
+                      </figure>
+                    </Reveal>
+                  ) : null}
+                </div>
+              </div>
             ))}
           </div>
         </div>

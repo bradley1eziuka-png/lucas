@@ -767,8 +767,9 @@ const allServices: Service[] = [
     title: "Installations & Hanging",
     short: "TVs, ceiling fans, light fixtures, mirrors, shelving, and holiday lights.",
     card: "TV mounting, ceiling fans, light fixtures, outlets and switch plates, mirrors, shelving, and holiday lights.",
-    image: "",
-    imageAlt: "",
+    image: "/images/work/outlet-cover-plate-1100.webp",
+    imageAlt:
+      "White electrical outlet with a cover plate on a navy blue wall above white baseboard",
     heroImage: "",
     heroAlt: "",
     eyebrow: "Fix It",
