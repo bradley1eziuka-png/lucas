@@ -105,7 +105,7 @@ const allServices: Service[] = [
     slug: "recurring-cleaning",
     seoTitle: "Recurring House Cleaning in Bremen, IN | Lucas Property Solutions",
     seoDescription:
-      "Weekly, biweekly, or monthly house cleaning in Bremen, Indiana from a family-owned, insured and bonded team. Starting at $200+. Get your estimate.",
+      "Weekly, biweekly, or monthly house cleaning in Bremen, Indiana from a family-owned, insured and bonded team. Starting at $150+. Get your estimate.",
     cta: "Get My Cleaning Estimate",
     sections: [
       {
@@ -129,7 +129,7 @@ const allServices: Service[] = [
       {
         heading: "How pricing works",
         body: [
-          "Standard cleaning starts at $200+ for a 2 bed / 1 bath home and $300+ for a 3 bed / 2 bath home, with starting prices for larger homes listed on our pricing page. Final pricing depends on property size, condition, current upkeep, and specific cleaning needs, so request an exact quote and we'll confirm it.",
+          "Standard cleaning starts at $150+ for a 2 bed / 1 bath home and $200+ for a 3 bed / 2 bath home, with starting prices for larger homes listed on our pricing page. Final pricing depends on property size, condition, current upkeep, and specific cleaning needs, so request an exact quote and we'll confirm it.",
         ],
       },
       {
@@ -289,7 +289,7 @@ const allServices: Service[] = [
     slug: "one-time-cleaning",
     seoTitle: "Residential Cleaning in Bremen, Indiana | Lucas Property Solutions",
     seoDescription:
-      "One-time and routine residential cleaning in Bremen, Indiana with no long-term commitment. Kitchen, bathroom, and floor cleaning from $200+. Get an estimate.",
+      "One-time and routine residential cleaning in Bremen, Indiana with no long-term commitment. Kitchen, bathroom, and floor cleaning from $150+. Get an estimate.",
     cta: "Request a One-Time Cleaning",
     sections: [
       {
@@ -313,7 +313,7 @@ const allServices: Service[] = [
       {
         heading: "How pricing works",
         body: [
-          "Standard cleaning starts at $200+ for a 2 bed / 1 bath home, $300+ for 3 bed / 2 bath, $400+ for 4 bed / 3 bath, and $500+ for 5+ bed / 4+ bath. Final pricing depends on your home's size, condition, and current upkeep.",
+          "Standard cleaning starts at $150+ for a 2 bed / 1 bath home, $200+ for 3 bed / 2 bath, $400+ for 4 bed / 3 bath, and $500+ for 5+ bed / 4+ bath. Final pricing depends on your home's size, condition, and current upkeep.",
         ],
       },
     ],
@@ -370,7 +370,7 @@ const allServices: Service[] = [
       },
       {
         q: "How much does a standard cleaning cost?",
-        a: "Standard cleaning starts at $200+ for a 2 bed / 1 bath home. See the pricing page for each home size; final pricing depends on your home's size and condition.",
+        a: "Standard cleaning starts at $150+ for a 2 bed / 1 bath home. See the pricing page for each home size; final pricing depends on your home's size and condition.",
       },
     ],
   },

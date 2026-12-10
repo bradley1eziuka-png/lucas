@@ -19,7 +19,7 @@ const sources = (): FaqSource[] => [
   },
   {
     q: "How much does cleaning cost?",
-    a: "Standard cleaning starts at $200+ for a 2 bed / 1 bath home, deep cleaning at $250+, and move-in/move-out cleaning at $275+. Final pricing depends on property size, condition, current upkeep, and specific cleaning needs. Try the ballpark calculator on this page or request an exact quote.",
+    a: "Standard cleaning starts at $150+ for a 2 bed / 1 bath home, deep cleaning at $250+, and move-in/move-out cleaning at $275+. Final pricing depends on property size, condition, current upkeep, and specific cleaning needs. Try the ballpark calculator on this page or request an exact quote.",
   },
   {
     q: "Is carpet cleaning included?",

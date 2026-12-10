@@ -52,13 +52,13 @@ export const CLEANING_SIZES: {
     id: "2-1",
     label: "2 bedrooms / 1 bathroom",
     short: "2 Bed / 1 Bath",
-    prices: { standard: 200, deep: 250, move: 275 },
+    prices: { standard: 150, deep: 250, move: 275 },
   },
   {
     id: "3-2",
     label: "3 bedrooms / 2 bathrooms",
     short: "3 Bed / 2 Bath",
-    prices: { standard: 300, deep: 350, move: 400 },
+    prices: { standard: 200, deep: 350, move: 400 },
   },
   {
     id: "4-3",
