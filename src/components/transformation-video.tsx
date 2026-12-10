@@ -1,7 +1,22 @@
 import { useEffect, useRef } from "react";
 import { TRANSFORMATION_VIDEO } from "@/lib/transformation-video";
 
-export function TransformationVideo({ className = "" }: { className?: string }) {
+type VideoConfig = {
+  src: string;
+  poster: string;
+  width: number;
+  height: number;
+  description: string;
+};
+
+/** Muted autoplay-in-view player. Defaults to the cleaning transformation video. */
+export function TransformationVideo({
+  className = "",
+  video = TRANSFORMATION_VIDEO,
+}: {
+  className?: string;
+  video?: VideoConfig;
+}) {
   const ref = useRef<HTMLVideoElement>(null);
 
   useEffect(() => {
@@ -53,12 +68,12 @@ export function TransformationVideo({ className = "" }: { className?: string }) 
       loop
       playsInline
       preload="none"
-      poster={TRANSFORMATION_VIDEO.poster}
-      width={TRANSFORMATION_VIDEO.width}
-      height={TRANSFORMATION_VIDEO.height}
-      aria-label={TRANSFORMATION_VIDEO.description}
+      poster={video.poster}
+      width={video.width}
+      height={video.height}
+      aria-label={video.description}
     >
-      <source src={TRANSFORMATION_VIDEO.src} type="video/mp4" />
+      <source src={video.src} type="video/mp4" />
       Your browser can&rsquo;t play this video.
     </video>
   );

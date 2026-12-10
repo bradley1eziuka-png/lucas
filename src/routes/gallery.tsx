@@ -6,7 +6,6 @@ import { FinalCta } from "@/components/final-cta";
 import { Reveal } from "@/components/reveal";
 import { TransformationVideo } from "@/components/transformation-video";
 import { TRANSFORMATION_VIDEO } from "@/lib/transformation-video";
-import { ProjectVideo } from "@/components/project-video";
 import { FANS_VIDEO, WORK_GROUPS, workImageSrc, workImageSrcSet } from "@/lib/work-media";
 
 export const Route = createFileRoute("/gallery")({
@@ -114,7 +113,7 @@ function GalleryPage() {
                     <Reveal delay={160}>
                       <figure className="overflow-hidden rounded-2xl border border-border bg-card shadow-sm break-inside-avoid">
                         <div className="aspect-video">
-                          <ProjectVideo />
+                          <TransformationVideo video={FANS_VIDEO} />
                         </div>
                         <figcaption className="px-4 py-3 text-sm font-medium text-foreground/80">
                           {FANS_VIDEO.caption}
