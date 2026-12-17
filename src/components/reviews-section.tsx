@@ -5,10 +5,11 @@ import { ChevronLeft, ChevronRight, Quote, Star } from "lucide-react";
 import { SectionHeading } from "@/components/section-heading";
 import { Reveal } from "@/components/reveal";
 import { featuredReviews, type Review } from "@/lib/reviews";
+import { GoogleRatingBadge, GoogleReviewCard } from "@/components/google-review";
 import { cn } from "@/lib/utils";
 
 export const REVIEWS_NOTE =
-  "Testimonials shared by our customers and transcribed from Lucas Property Solutions' promotional materials. They are not verified third-party platform reviews.";
+  "The testimonials in this group were shared by our customers and transcribed from Lucas Property Solutions' promotional materials. They are not verified third-party platform reviews.";
 
 const AUTOPLAY_MS = 5500;
 
@@ -111,9 +112,11 @@ function ReviewsCarousel() {
               role="group"
               aria-roledescription="slide"
               aria-label={`${i + 1} of ${featuredReviews.length}`}
-              className="min-w-0 shrink-0 grow-0 basis-full pb-4 pl-6 md:basis-1/2 lg:basis-1/3"
+              className="flex min-w-0 shrink-0 grow-0 basis-full pb-4 pl-6 md:basis-1/2 lg:basis-1/3"
             >
-              <ReviewCard review={r} stars />
+              <div className="flex-1">
+                <GoogleReviewCard review={r} />
+              </div>
             </div>
           ))}
         </div>
@@ -160,7 +163,11 @@ export function ReviewsSection() {
           description="Here's what customers say about April's cleaning."
         />
 
-        <div className="mt-12">
+        <div className="mt-6 flex justify-center">
+          <GoogleRatingBadge />
+        </div>
+
+        <div className="mt-10">
           <ReviewsCarousel />
         </div>
 

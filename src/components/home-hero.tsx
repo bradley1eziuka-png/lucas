@@ -8,6 +8,7 @@ import {
 } from "@/lib/business";
 import { EstimateForm } from "@/components/estimate-form";
 import { Reveal } from "@/components/reveal";
+import { GoogleRatingBadge } from "@/components/google-review";
 
 const TRUST = [
   { icon: Award, label: "25 Years of Cleaning Experience" },
@@ -35,6 +36,9 @@ export function HomeHero() {
         <div className="grid items-center gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:gap-14">
           {/* Left: intro + CTAs */}
           <Reveal>
+            <div className="mb-4">
+              <GoogleRatingBadge variant="hero" />
+            </div>
             <span className="mb-4 inline-block text-xs font-semibold uppercase tracking-[0.2em] text-primary">
               {business.businessType}
             </span>
