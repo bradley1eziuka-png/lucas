@@ -75,6 +75,8 @@ export interface BusinessConfig {
     yelp: string;
   };
   googleBusinessProfileUrl: string;
+  /** Link that opens the Google reviews panel for the business. Used by the review badges only (not structured data). */
+  googleReviewsUrl: string;
 
   // ── Branding ──────────────────────────────────────────────────────────
   branding: {
@@ -245,6 +247,8 @@ From routine cleaning and deep cleans to minor repairs and household item remova
     yelp: "",
   },
   googleBusinessProfileUrl: "",
+  googleReviewsUrl:
+    "https://www.google.com/search?q=Lucas+Property+Solutions+LLC&ie=UTF-8#lrd=0x4f219718e4dbda67:0x121b96746c855b88,1,,,,",
 
   // ── Branding ──────────────────────────────────────────────────────────
   branding: {

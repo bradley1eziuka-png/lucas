@@ -9,13 +9,13 @@ import { business } from "./business";
 /**
  * Google Business Profile rating, stored centrally. Update `count` only after verifying the
  * new number on the Google profile; the site never fetches or scrapes Google.
- * The link comes from `business.googleBusinessProfileUrl`. While that is blank the badges
+ * The link comes from `business.googleReviewsUrl`. While that is blank the badges
  * are not clickable (no link is invented).
  */
 export const GOOGLE_RATING = {
   rating: 5.0,
   count: 10,
-  url: business.googleBusinessProfileUrl,
+  url: business.googleReviewsUrl,
 };
 
 export type ReviewSource = "google" | "testimonial";
