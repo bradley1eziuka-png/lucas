@@ -10,9 +10,10 @@
 //  • `category` decides the group and which phone number the page shows
 //    (Clean It → cleaning line, Fix It / Clear It → handyman & property line).
 //  • `formOption` must match one of the Service Needed options in estimate-form.tsx.
-//  • `image: ""` shows a branded icon panel instead of a photo. Only use a client photo when
-//    it reasonably fits the service (no stock photos). Move-In/Out and Decluttering have no
-//    suitable client photo yet, so they keep the icon panel.
+//  • `image: ""` shows a branded icon panel instead of a photo. Client photos are used where
+//    they fit the service. Services without one use an illustration from /images/services
+//    (AI-generated, no people). Those are decorative only: never add them to the Gallery or
+//    present them as completed Lucas Property Solutions projects.
 //  • Disabled services disappear everywhere and their URL returns a real 404.
 // ─────────────────────────────────────────────────────────────────────────
 
@@ -75,6 +76,8 @@ export type Service = {
   /** Card / page photo. "" = branded icon panel. */
   image: string;
   imageAlt: string;
+  /** Optional CSS object-position for the service-page image crop (default centered). */
+  imagePosition?: string;
   /** Hero background photo. "" = plain branded hero. */
   heroImage: string;
   heroAlt: string;
@@ -423,8 +426,10 @@ const allServices: Service[] = [
     title: "Move-In / Move-Out Cleaning",
     short: "Cleaning for people moving into or out of a property.",
     card: "Detailed cleaning for people moving into or out of a property.",
-    image: "",
-    imageAlt: "",
+    image: "/images/services/empty-home-moving-boxes.webp",
+    imageAlt:
+      "Empty sunlit living area with hardwood floors, a plant, and stacked moving boxes (illustration)",
+    imagePosition: "15% 60%",
     heroImage: "",
     heroAlt: "",
     eyebrow: "Clean It",
@@ -592,8 +597,9 @@ const allServices: Service[] = [
     title: "Decluttering & Organizing",
     short: "Help organizing spaces and removing clutter.",
     card: "Help organizing your spaces and removing clutter so everything has its place.",
-    image: "",
-    imageAlt: "",
+    image: "/images/services/organized-storage-closet.webp",
+    imageAlt:
+      "Organized storage closet with labeled bins, woven baskets, folded linens, and hanging sweaters (illustration)",
     heroImage: "",
     heroAlt: "",
     eyebrow: "Clean It",
@@ -677,8 +683,10 @@ const allServices: Service[] = [
     title: "Handyman & Minor Repairs",
     short: "Minor plumbing, drywall, door, caulking, and trim repairs.",
     card: "Minor plumbing issues, faucets, drywall, doors, caulking, trim, and other minor household repairs.",
-    image: "",
-    imageAlt: "",
+    image: "/images/services/shelf-and-hand-tools.webp",
+    imageAlt:
+      "Wooden wall shelf with a plant and framed picture above a toolbox, level, screwdriver, and hammer (illustration)",
+    imagePosition: "30% 50%",
     heroImage: "",
     heroAlt: "",
     eyebrow: "Fix It",
@@ -847,8 +855,10 @@ const allServices: Service[] = [
     title: "Assembly Services",
     short: "Furniture, grills, sheds, playsets, and more.",
     card: "Furniture, grill, shed, and playset assembly, plus other assembly and installations.",
-    image: "",
-    imageAlt: "",
+    image: "/images/services/bookshelf-and-power-tools.webp",
+    imageAlt:
+      "Assembled bookshelf with books and baskets beside a cordless drill, tool bag, and tape measure (illustration)",
+    imagePosition: "35% 50%",
     heroImage: "",
     heroAlt: "",
     eyebrow: "Fix It",
@@ -928,8 +938,9 @@ const allServices: Service[] = [
     title: "Junk Removal",
     short: "Furniture, appliances, yard debris, and household items hauled away.",
     card: "Household items, furniture, appliances, yard debris, construction debris, and general junk hauled away.",
-    image: "",
-    imageAlt: "",
+    image: "/images/services/garage-items-for-removal.webp",
+    imageAlt:
+      "Driveway outside a garage with an armchair, mattress, boxes, and other household items set out for removal (illustration)",
     heroImage: "",
     heroAlt: "",
     eyebrow: "Clear It",
@@ -1023,8 +1034,9 @@ const allServices: Service[] = [
     title: "Property & Estate Cleanouts",
     short: "Garage, basement, attic, property, and estate cleanouts.",
     card: "Garage, basement, and attic cleanouts, property cleanups, and estate cleanouts.",
-    image: "",
-    imageAlt: "",
+    image: "/images/services/suburban-home-exterior.webp",
+    imageAlt:
+      "Suburban house exterior with a front walkway, landscaped beds, and a covered porch (illustration)",
     heroImage: "",
     heroAlt: "",
     eyebrow: "Clear It",
@@ -1104,8 +1116,9 @@ const allServices: Service[] = [
     title: "Estate Sale Assistance",
     short: "Help with estate sale arrangements and organizing belongings.",
     card: "Help with estate sale arrangements, organizing belongings, and preparing properties for transitions.",
-    image: "",
-    imageAlt: "",
+    image: "/images/services/estate-sale-antiques.webp",
+    imageAlt:
+      "Antique lamp, framed landscape painting, vintage books, a floral teapot, and a crystal bowl on a wooden sideboard (illustration)",
     heroImage: "",
     heroAlt: "",
     eyebrow: "Clear It",

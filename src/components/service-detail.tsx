@@ -142,6 +142,9 @@ export function ServiceDetail() {
                   src={service.image}
                   alt={service.imageAlt}
                   loading="lazy"
+                  style={
+                    service.imagePosition ? { objectPosition: service.imagePosition } : undefined
+                  }
                   className="aspect-[4/5] w-full object-cover sm:aspect-square"
                 />
               ) : (
