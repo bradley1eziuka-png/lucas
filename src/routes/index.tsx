@@ -30,6 +30,7 @@ function Index() {
     <>
       <HomeHero />
       <BenefitsStrip />
+      <ReviewsSection />
       <ServicesSection />
       <section
         id="estimate-calculator"
@@ -41,7 +42,6 @@ function Index() {
       <AboutSection />
       <HowItWorks />
       <GallerySection />
-      <ReviewsSection />
       <FaqSection />
       <FinalCta />
     </>
