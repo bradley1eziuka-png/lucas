@@ -4,6 +4,7 @@ import { pageHead, BRAND_SHORT } from "@/lib/seo";
 import { PageHero } from "@/components/page-hero";
 import { FinalCta } from "@/components/final-cta";
 import { Reveal } from "@/components/reveal";
+import { HolidayGallery } from "@/components/holiday-gallery";
 import { TransformationVideo } from "@/components/transformation-video";
 import { TRANSFORMATION_VIDEO } from "@/lib/transformation-video";
 import { FANS_VIDEO, WORK_GROUPS, workImageSrc, workImageSrcSet } from "@/lib/work-media";
@@ -125,6 +126,20 @@ function GalleryPage() {
               </div>
             ))}
           </div>
+        </div>
+      </section>
+
+      <section className="border-t border-border px-4 py-16 sm:px-6 lg:px-8 lg:py-20">
+        <div className="mx-auto max-w-7xl">
+          <div className="mb-10 text-center">
+            <h2 className="text-balance text-3xl font-bold text-foreground sm:text-4xl">
+              Seasonal Home Styling &amp; Holiday Work
+            </h2>
+            <p className="mx-auto mt-3 max-w-2xl text-pretty text-muted-foreground">
+              A look at seasonal home styling, holiday displays, and decorated spaces from our work.
+            </p>
+          </div>
+          <HolidayGallery />
         </div>
       </section>
 
