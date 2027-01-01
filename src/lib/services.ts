@@ -87,7 +87,13 @@ export type Service = {
   overview: string;
   tasks: string[];
   benefits: string[];
-  faqs: { q: string; a: string }[];
+  faqs: {
+    q: string;
+    a: string;
+    /** Keep out of FAQPage structured data (e.g. unconfirmed pricing). */ noSchema?: boolean;
+  }[];
+  /** Emit FAQPage structured data for this page's visible FAQs (except noSchema items). */
+  faqSchema?: boolean;
   /** Custom <title> for the service page. */
   seoTitle: string;
   /** Custom meta description for the service page. */
@@ -504,6 +510,12 @@ const allServices: Service[] = [
         slug: "property-estate-cleanouts",
         after: " can clear the way first.",
       },
+      {
+        before: "Handling an estate? See ",
+        anchor: "estate sale assistance",
+        slug: "estate-sale-assistance",
+        after: ".",
+      },
     ],
     enabled: true,
     priority: false,
@@ -586,6 +598,12 @@ const allServices: Service[] = [
         before: "Clearing out an entire property? See ",
         anchor: "property and estate cleanouts",
         slug: "property-estate-cleanouts",
+        after: ".",
+      },
+      {
+        before: "Organizing belongings ahead of a sale? See ",
+        anchor: "estate sale assistance",
+        slug: "estate-sale-assistance",
         after: ".",
       },
     ],
@@ -929,6 +947,12 @@ const allServices: Service[] = [
         slug: "decluttering-organizing",
         after: " can help you decide what stays.",
       },
+      {
+        before: "Selling belongings from an estate? See ",
+        anchor: "estate sale assistance",
+        slug: "estate-sale-assistance",
+        after: ".",
+      },
     ],
     enabled: true,
     priority: true,
@@ -1072,13 +1096,25 @@ const allServices: Service[] = [
     slug: "estate-sale-assistance",
     seoTitle: "Estate Sale Assistance in Bremen, IN | Lucas Property Solutions",
     seoDescription:
-      "Estate sale assistance in Bremen, Indiana: help with estate sale arrangements, organizing belongings, and preparing a property for a transition. Call to discuss your needs.",
-    cta: "Ask About Estate Sale Assistance",
+      "Estate sale help in Bremen, IN and nearby Plymouth, Elkhart & South Bend: estate sale arrangements, organizing belongings, and property prep. Call for a quote.",
+    cta: "Request an Estate Sale Quote",
     sections: [
       {
-        heading: "Help when a property is changing hands",
+        heading: "Estate sale help in Bremen, Indiana",
         body: [
-          "Lucas Property Solutions helps families and property owners with estate sale arrangements, organizing belongings, and preparing properties for transitions. Contact our team to discuss your estate sale needs and available services.",
+          "Settling a loved one's estate, downsizing, or getting a property ready to change hands means a lot of belongings and a lot of decisions. Lucas Property Solutions is a family-owned business based in Bremen, Indiana. We help families and property owners with estate sale arrangements, organizing belongings, and preparing properties for transitions.",
+        ],
+      },
+      {
+        heading: "What we can help with",
+        body: [
+          "Estate sale arrangements, organizing belongings, and preparing a property for a transition. Every estate is different, so the exact help we provide is confirmed when you contact us. Tell us about the property and what you hope to accomplish, and we'll talk through which services fit.",
+        ],
+      },
+      {
+        heading: "How to get started",
+        body: [
+          "Call or send a request. It helps to know the town where the property is located, a general idea of what is in it, and your timeline. We'll talk through how we can help and how the arrangement would work before you move forward.",
         ],
       },
       {
@@ -1090,7 +1126,7 @@ const allServices: Service[] = [
       {
         heading: "How pricing works",
         body: [
-          "Estate sale commission: 35–45% of sales proceeds (pending confirmation of final terms). Please call us to discuss how this applies to your situation. Estate cleanouts are priced separately.",
+          "Estate sale commission: 35\u201345% of sales proceeds (pending confirmation of final terms). Please call us to discuss how this applies to your situation. Estate cleanouts are priced separately.",
         ],
       },
     ],
@@ -1102,10 +1138,22 @@ const allServices: Service[] = [
         after: ".",
       },
       {
-        before: "For smaller hauling jobs, see ",
-        anchor: "junk removal",
-        slug: "junk-removal",
+        before: "Sorting through belongings first? Our ",
+        anchor: "decluttering and organizing",
+        slug: "decluttering-organizing",
+        after: " service can help.",
+      },
+      {
+        before: "Getting a property ready to sell? See ",
+        anchor: "real estate cleaning and staging",
+        slug: "real-estate-cleaning-staging",
         after: ".",
+      },
+      {
+        before: "When the property is empty, ",
+        anchor: "move-out cleaning",
+        slug: "move-in-move-out-cleaning",
+        after: " can finish the job.",
       },
     ],
     enabled: true,
@@ -1122,11 +1170,11 @@ const allServices: Service[] = [
     heroImage: "",
     heroAlt: "",
     eyebrow: "Clear It",
-    tagline: "A helping hand through a transition.",
+    tagline: "Estate sale help for Bremen, Indiana families.",
     intro:
-      "Helping families and property owners with estate sale arrangements, organizing belongings, and preparing properties for transitions.",
+      "Estate sale help in Bremen, Indiana and nearby communities: estate sale arrangements, organizing belongings, and preparing a property for a transition.",
     overview:
-      "Lucas Property Solutions helps families and property owners with estate sale arrangements, organizing belongings, and preparing properties for transitions. Contact our team to discuss your estate sale needs and available services.",
+      "Lucas Property Solutions helps families and property owners in Bremen, Indiana and nearby communities with estate sale arrangements, organizing belongings, and preparing properties for transitions. Contact our team to discuss your estate sale needs and available services.",
     tasks: [
       "Estate sale arrangements",
       "Organizing belongings",
@@ -1137,14 +1185,32 @@ const allServices: Service[] = [
       "Separate from estate cleanouts, so you only choose what you need",
       "Terms discussed with you up front",
     ],
+    faqSchema: true,
     faqs: [
       {
         q: "How much does estate sale assistance cost?",
-        a: "Estate sale commission: 35–45% of sales proceeds (pending confirmation of final terms). Call (574) 850-3716 and we'll talk through your situation.",
+        a: "Estate sale commission: 35\u201345% of sales proceeds (pending confirmation of final terms). Call (574) 850-3716 and we'll talk through your situation.",
+        noSchema: true,
       },
       {
         q: "Are estate sales and estate cleanouts the same thing?",
         a: "No. Estate sale assistance is about selling and organizing items. An estate cleanout is about clearing unwanted belongings from a property. Let us know which you need, or both.",
+      },
+      {
+        q: "What exactly will you do for my estate sale?",
+        a: "Every estate is different, so the exact help we provide is confirmed when you contact us. We help with estate sale arrangements, organizing belongings, and preparing properties for transitions. Call (574) 850-3716 or request a quote and we'll talk through what you need.",
+      },
+      {
+        q: "What areas do you serve for estate sale help?",
+        a: "We're based in Bremen, Indiana and serve Bremen, Elkhart, South Bend, Plymouth, Lake of the Woods, Bristol, Mishawaka, Granger, North Liberty, and Rochester. Not sure whether your property is in range? Call and we'll let you know.",
+      },
+      {
+        q: "What should I have ready when I call?",
+        a: "The town where the property is located, a general idea of what is in it, and your timeline. It also helps to know whether unwanted items will need to be cleared out as well.",
+      },
+      {
+        q: "What about items that aren't part of the sale?",
+        a: "Estate cleanouts clear unwanted belongings from a property, and junk removal handles hauling. Those are separate services you can ask about. Cleaning is also available for the finished space.",
       },
     ],
   },

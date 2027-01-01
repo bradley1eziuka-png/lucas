@@ -45,6 +45,11 @@ const sources = (): FaqSource[] => [
     requiresService: "junk-removal",
   },
   {
+    q: "Do you help with estate sales?",
+    a: "We offer estate sale assistance for families and property owners, including help with estate sale arrangements, organizing belongings, and preparing properties for transitions. Estate cleanouts, which clear unwanted belongings from a property, are a separate service. Call to talk through what you need.",
+    requiresService: "estate-sale-assistance",
+  },
+  {
     q: "Which areas do you serve?",
     a: "We're based in Bremen, Indiana and serve Bremen, Elkhart, South Bend, Plymouth, Lake of the Woods, Bristol, Mishawaka, Granger, North Liberty, and Rochester.",
   },

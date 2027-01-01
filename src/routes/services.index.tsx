@@ -14,7 +14,7 @@ export const Route = createFileRoute("/services/")({
       title: `Residential Cleaning & Handyman Services in Bremen, IN | ${BRAND_SHORT}`,
       rawTitle: true,
       description:
-        "Residential cleaning, handyman and minor repairs, junk removal, and estate cleanouts from a family-owned business in Bremen, Indiana. Request a free estimate.",
+        "Residential cleaning, handyman and minor repairs, junk removal, estate cleanouts, and estate sale assistance from a family-owned business in Bremen, Indiana. Request a free estimate.",
       path: "/services",
       image: business.images.servicesHero.src,
     }),
